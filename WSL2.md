@@ -142,4 +142,4 @@ wsl --shutdown
 
 Distribusi Kali Linux mengikuti lisensi [Offensive Security](https://www.kali.org/docs/policy/kali-linux-licensing/)
 
-* * *git 
+* * *
